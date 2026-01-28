@@ -1,0 +1,22 @@
+var myElement1=document.querySelector("#mybox1");
+myElement1.addEventListener("mousemove",()=>{
+    myElement1.style.backgroundColor="orange";
+    myElement1.style.Color="white";
+    myElement1.style.fontsize="10px";
+    myElement1.style.fontweight="bold";
+    myElement1.innerText="mousemove";
+});
+myElement1.addEventListener("mousedown",()=>{
+    myElement1.style.backgroundColor="red";
+    myElement1.style.Color="white";
+    myElement1.style.fontsize="10px";
+    myElement1.style.fontweight="bold";
+    myElement1.innerText="mousedown";
+});
+myElement1.addEventListener("mouseup",()=>{
+    myElement1.style.backgroundColor="green";
+    myElement1.style.Color="white";
+    myElement1.style.fontsize="10px";
+    myElement1.style.fontweight="bold";
+    myElement1.innerText="mouseup";
+});

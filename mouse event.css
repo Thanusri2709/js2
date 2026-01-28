@@ -1,0 +1,11 @@
+#mybox1{
+    height: 250px;
+    width: 250px;
+    background-color: blue;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
